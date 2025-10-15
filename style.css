@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color:lavender;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(./bgimage.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+#parent{
+    height: 70vh;
+    width: 70vw;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+    /* border: 1px solid rgb(150, 57, 80); */
+    object-fit: cover;
+    border-radius: 25px;
+    overflow: hidden;
+    gap: 10px;
+   box-shadow: 1px 2px 55px rgb(79, 102, 202);
+}
+.item{
+    /* background-color: aqua; */
+    border: 2px solid rgb(255, 0, 0);
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 1px 2px 55px rgb(79, 102, 202);
+    border: none;
+}
+.item1{
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+.item2{
+    grid-column: 4/5;
+    grid-row: 1/2;
+}
+.item3{
+    grid-column: 1/2;
+    grid-row: 2/5;
+}
+.item4{
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+.item5{
+    grid-column: 3/4;
+    grid-row: 2/3;
+}
+.item6{
+    grid-column: 4/5;
+    grid-row: 2/3;
+}
+.item7{
+    grid-column: 2/4;
+    grid-row: 3/4;
+}
+.item8{
+    grid-column: 4/5;
+    grid-row: 3/5;
+}
+.item9{
+    grid-column: 2/4;
+    grid-row: 4/5;
+}
+.item>img{
+    height: 100%;
+    width: 100%;
+    object-fit:cover center;
+    object-position:center bottom;
+}
+.item1>img{
+    /* object-position:top bottom; */
+    object-fit: fill;
+}
+h1{
+    font-size:78px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 1000px;
+    margin-bottom:20px ;
+    margin-top: -40px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 20px;
+}
